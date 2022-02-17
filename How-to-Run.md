@@ -9,7 +9,7 @@
 5. Done!
 
 
-~=FOR BEGGINERS~=
+=-FOR BEGGINERS-=
 1. Open the folder
 2. Open main.py
 
