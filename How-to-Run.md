@@ -3,7 +3,7 @@
 2. Right Click the file and press 'Extract All' change the file path to the 'Desktop'
 
 
-FOR ADVANCED USERS
+==FOR ADVANCED USERS==
 
 
 1. Open PowerShell
@@ -13,7 +13,7 @@ FOR ADVANCED USERS
 5. Done!
 
 
-=-FOR BEGGINERS-=
+==FOR BEGGINERS==
 1. Open the folder
 2. Open main.py
 
