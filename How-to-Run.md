@@ -7,7 +7,11 @@
 3. Press enter
 4. Type 'python main.py'
 5. Done!
+
+
 ~=FOR BEGGINERS~=
 1. Open the folder
 2. Open main.py
+
+
 ~==~==~==~==~==~==~==~
