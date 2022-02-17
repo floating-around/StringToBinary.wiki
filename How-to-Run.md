@@ -7,7 +7,7 @@
 3. Press enter
 4. Type 'python main.py'
 5. Done!
------------------------
+--END OF ADVANCED INSTALL--
 --FOR BEGGINERS--
 1. Open the folder
 2. Open main.py
